@@ -5,8 +5,8 @@ A fast-paced 2D endless runner game set in a vibrant pixel-art jungle environmen
 ## 📸 Gameplay Screenshots
 
 <p align="center">
-  <img src="[.github/screenshots/screen1.png" alt="Main Menu" width="400](https://github.com/eng-musab5/t_rex_runner/blob/e19372ecf2c9ea79eab460415adafa42b6be71c0/github/screenshots/screen1.png)" />
-  <img src="[.github/screenshots/screen2.png" alt="Gameplay Screen" width="400](https://github.com/eng-musab5/t_rex_runner/blob/e19372ecf2c9ea79eab460415adafa42b6be71c0/github/screenshots/screen2.png)" />
+  <img src="https://github.com/eng-musab5/t_rex_runner/blob/main/github/screenshots/screen1.png" />
+  <img src="https://github.com/eng-musab5/t_rex_runner/blob/main/github/screenshots/screen2.png" />
 </p>
 
 ## 📲 Download & Play (Android)
